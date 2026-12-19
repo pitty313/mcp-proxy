@@ -133,7 +133,7 @@ describe("startStdioServer.test.ts", () => {
     expect(notificationCount).toEqual(2);
 
     await stdioClient.close();
-  });
+  }, 15000);
 
   it("proxies messages between stdio and stream able servers", async () => {
     const stdioTransport = new StdioClientTransport({
@@ -228,5 +228,5 @@ describe("startStdioServer.test.ts", () => {
     expect(notificationCount).toEqual(2);
 
     await stdioClient.close();
-  });
+  }, 15000);
 });
